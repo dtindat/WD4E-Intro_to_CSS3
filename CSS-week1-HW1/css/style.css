@@ -1,4 +1,90 @@
-body{
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 150%;
+/* ===== Body: font family + font size ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 120%;
+  margin: 0;
+}
+
+/* ===== Header: background color ===== */
+header {
+  background-color: #2f5d3a;
+  color: #ffffff;
+  padding-bottom: 20px;
+}
+
+header img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 50%;
+}
+
+/* ===== Nav: background color ===== */
+nav {
+  background-color: #1d3b26;
+  padding: 10px 0;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* ===== List items: display + width ===== */
+li {
+  display: inline-block;
+  width: 30%;
+  text-align: center;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== h1: text-align, font-family, color ===== */
+h1 {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #ffffff;
+}
+
+/* ===== Main: background color + font size ===== */
+main {
+  background-color: #f3f8ee;
+  color: #1b1b1b;
+  font-size: 110%;
+  padding: 20px 8%;
+}
+
+main a {
+  color: #14502a;
+}
+
+main img {
+  margin: 8px;
+  border: 3px solid #2f5d3a;
+  border-radius: 6px;
+}
+
+/* ===== p: line height ===== */
+p {
+  line-height: 1.6;
+}
+
+/* ===== Footer: background color ===== */
+footer {
+  background-color: #1d3b26;
+  color: #ffffff;
+  font-size: 80%;
+  padding: 10px 8%;
+}
+
+footer a {
+  color: #ffe08a;
 }
